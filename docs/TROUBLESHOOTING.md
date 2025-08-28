@@ -52,9 +52,9 @@ Common issues and solutions for the Nextcloud Link Generator.
 
 ## Display Issues
 
-### ❌ ASCII Art Shows Strange Characters (â–ˆâ–ˆâ–ˆâ•—)
+### ❌ Display Characters Show as Strange Symbols (â–ˆâ–ˆâ–ˆâ•—)
 
-**Problem**: ASCII art displays as scrambled characters instead of box drawing
+**Problem**: Header displays as scrambled characters instead of proper symbols
 
 **Solutions**:
 1. **Use PowerShell 7** (recommended):

@@ -8,7 +8,7 @@ A lightweight Windows context menu tool that generates public links to files and
 - **Simple configuration** - All settings in one place at the top of the script
 - **Flexible path mapping** - Convert any local path to Nextcloud path with regex patterns
 - **Robust error handling** - Automatic retry mechanism with detailed feedback
-- **Beautiful interface** - ASCII art header with color-coded output
+- **Clean interface** - Color-coded output for better readability
 - **Instant clipboard copy** - Links automatically copied and ready to paste
 - **Battle-tested** - Successfully tested with real Nextcloud instances
 
@@ -20,12 +20,12 @@ A lightweight Windows context menu tool that generates public links to files and
 - Administrator rights for registry installation
 
 ### Recommended: PowerShell 7
-For the best experience with ASCII art display, we recommend using **PowerShell 7**:
+For the best terminal experience, we recommend using **PowerShell 7**:
 - Download from [GitHub](https://github.com/PowerShell/PowerShell/releases)
 - Better UTF-8 character support
-- Enhanced terminal experience
+- Enhanced display and performance
 
-If using Windows PowerShell 5.1, the script works fine but ASCII art may display incorrectly.
+If using Windows PowerShell 5.1, the script works perfectly but some display characters may render differently.
 
 ## 🛠️ Quick Setup
 
@@ -64,7 +64,7 @@ $PATH_MAPPINGS = @(
 
 1. **Right-click** any file or folder in Windows Explorer
 2. Select **"Generate Nextcloud Link"**
-3. Wait for the beautiful ASCII art to appear
+3. Wait for the script to process
 4. **Paste** the link anywhere - it's already in your clipboard!
 
 ## 🔧 Usage
@@ -157,13 +157,9 @@ This will show:
 
 ## 🎨 What You'll See
 
-When you run the script, you'll see beautiful ASCII art:
+When you run the script, you'll see:
 
 ```
- ███                          ███ 
- ████                        ████ 
-█████   ██              ██   █████
-
 NEXTCLOUD LINK GENERATOR
 =========================
 
