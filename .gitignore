@@ -1,0 +1,35 @@
+# Logs and temporary files
+*.log
+*.tmp
+curl_output.txt
+
+# Windows thumbnails
+Thumbs.db
+ehthumbs.db
+
+# Configuration files with sensitive data
+*config_local.ps1
+*credentials.ps1
+*.env
+
+# PowerShell specific
+*.ps1xml
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?

@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+; Context menu entry for files
+[HKEY_CLASSES_ROOT\*\shell\ExportNextcloudLink]
+@="Generate Nextcloud Link"
+
+[HKEY_CLASSES_ROOT\*\shell\ExportNextcloudLink\command]
+@="pwsh -NoProfile -ExecutionPolicy Bypass -File \"C:\\path\\to\\your\\ExportNextcloudLink.ps1\" -FilePath \"%1\""
+
+; Context menu entry for directories
+[HKEY_CLASSES_ROOT\Directory\shell\ExportNextcloudLink]
+@="Generate Nextcloud Link"
+
+[HKEY_CLASSES_ROOT\Directory\shell\ExportNextcloudLink\command]
+@="pwsh -NoProfile -ExecutionPolicy Bypass -File \"C:\\path\\to\\your\\ExportNextcloudLink.ps1\" -FilePath \"%1\""
